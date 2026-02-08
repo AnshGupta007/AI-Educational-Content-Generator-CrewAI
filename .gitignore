@@ -1,0 +1,17 @@
+# Environment variables — NEVER push API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Vector store (large files)
+vectorstore/
+
+# Data files
+data/*.pdf
+
+# OS files
+.DS_Store
